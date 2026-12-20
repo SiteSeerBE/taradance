@@ -42,13 +42,13 @@
 
 .scrollingBg {
   position: relative;
+  // new block formatting context: keeps the Preview's negative margin-top
+  // from collapsing through, so the Preview box overlaps the hero
+  display: flow-root;
   padding: 0 0 4em 0;
   line-height: 1.6;
   box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
   z-index: 2;
-  @media screen and (min-width: 48em) {
-    padding: 200px 0 4em 0;
-  }
 }
 
 .videoLogo img {
