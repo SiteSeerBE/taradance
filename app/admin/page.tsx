@@ -23,7 +23,6 @@ const Admin: React.FC = () => {
             <LinkButton href="/admin/agenda" label="Agenda" full />
             <LinkButton href="/admin/nieuws" label="Nieuws" full />
             <LinkButton href="/admin/menu" label="Menu" full />
-            <LinkButton href="/admin/product" label="Producten" full />
             <LinkButton href="/admin/inhoud" label="Paginas" full />
           </details>
           <details name="admin-new" className="col-xs-12 col-sm-6 col-md-4">
@@ -35,13 +34,11 @@ const Admin: React.FC = () => {
               full
             />
             <LinkButton href="/admin/menu/0" label="Menu item" full />
-            <LinkButton href="/admin/product/0" label="Product" full />
             <LinkButton href="/admin/inhoud/toevoegen" label="Pagina" full />
           </details>
           <details name="admin-members" className="col-xs-12 col-sm-6 col-md-4">
             <summary role="button">Ledenbeheer</summary>
             <LinkButton href="/admin/gebruikers" label="Gebruikers" full />
-            <LinkButton href="/admin/dansers" label="Dansers" full />
           </details>
         </div>
       </div>

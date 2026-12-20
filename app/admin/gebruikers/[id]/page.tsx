@@ -1,11 +1,8 @@
 import ChangeRole from "@/components/admin/ChangeRole";
-import ChildAccounts from "@/components/admin/ChildAccounts";
 import { Breadcrumb, Breadcrumbs } from "@/components/breadcrumbs";
 import FourOhFour from "@/components/FourOhFour";
-import OrderList from "@/components/product/OrderList";
 import { prisma } from "@/lib/prisma";
 import type { Product, User, UserProduct } from "@prisma/client";
-import Link from "next/link";
 
 type UsersWithChildren = User & {
   childAccounts?: User[];
@@ -62,26 +59,12 @@ const UserAdmin = ({ user }: { user: UsersWithChildren }) => {
             <h3>
               {user.firstName} {user.lastName}
             </h3>
-            {user.parentAccount && (
-              <p>
-                Onder:{" "}
-                <Link href={`/admin/gebruikers/${user.parentAccount.id}`}>
-                  {user.parentAccount.firstName} {user.parentAccount.lastName}
-                </Link>
-              </p>
-            )}
             <p>{user.email}</p>
             {user.id && (
               <ChangeRole currentRole={user.role || undefined} id={user.id} />
             )}
           </div>
-          <ChildAccounts
-            childAccounts={user.childAccounts || []}
-            userId={user.id}
-          />
         </div>
-        <h3>Lessen</h3>
-        <OrderList orders={user.userProductsFor || []} />
       </article>
     </div>
   );

@@ -18,11 +18,6 @@ const Danser: React.FC = () => {
           <nav className="col-xs-12 col-md-12">
             <ul className="row">
               <li className="col-xs-12 col-md-4">
-                <Link href="/danser/mijn-lessen">
-                  <button className="w-full">Mijn lessen</button>
-                </Link>
-              </li>
-              <li className="col-xs-12 col-md-4">
                 <a
                   href="https://docs.google.com/spreadsheets/d/1lOSgYU2uFdPcX33Et3zgQUAd1qHNgs44DDJU1o_iQ6c/edit?gid=0#gid=0"
                   target="_blank"
@@ -38,15 +33,6 @@ const Danser: React.FC = () => {
                   rel="noopener noreferrer"
                 >
                   <button className="w-full">Documenten</button>
-                </a>
-              </li>
-              <li className="col-xs-12 col-md-4">
-                <a
-                  href="https://www.irishdanceshop.com/product-category/sportswear-for-school/schools-p-z/tara-dance-academy/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <button className="w-full">Scoil Rince Celtus goodies</button>
                 </a>
               </li>
               <li className="col-xs-12 col-md-4">
